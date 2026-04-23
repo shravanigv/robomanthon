@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-container wide">
+    <div class="card">
+      <h1>HR Dashboard</h1>
+      <p id="hrWelcomeText" class="subtitle"></p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Employee Email</th>
+              <th>Date</th>
+              <th>Leave Type</th>
+              <th>File Name</th>
+            </tr>
+          </thead>
+          <tbody id="leaveTableBody"></tbody>
+        </table>
+      </div>
+
+      <p id="noDataMessage" class="message"></p>
+
+      <div class="actions">
+        <button id="logoutButton" type="button" class="secondary">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/hr.js"></script>
+</body>
+</html>

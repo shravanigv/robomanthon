@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply Leave</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-container">
+    <div class="card">
+      <h1>Apply for Leave</h1>
+      <p id="applyWelcomeText" class="subtitle"></p>
+
+      <form id="leaveForm" class="form">
+        <label for="leaveDate">Date</label>
+        <input type="date" id="leaveDate" required />
+
+        <label for="leaveType">Leave Type</label>
+        <select id="leaveType" required>
+          <option value="">Select leave type</option>
+          <option value="Sick Leave">Sick Leave</option>
+          <option value="Casual Leave">Casual Leave</option>
+        </select>
+
+        <div id="fileUploadWrapper" class="hidden">
+          <label for="medicalFile">Upload Medical File (Required for Sick Leave)</label>
+          <input type="file" id="medicalFile" />
+        </div>
+
+        <button type="submit">Submit Leave</button>
+        <p id="applyMessage" class="message"></p>
+      </form>
+
+      <div class="actions top-gap">
+        <a class="button-link secondary" href="dashboard.html">Back to Dashboard</a>
+        <button id="logoutButton" type="button" class="secondary">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/apply.js"></script>
+</body>
+</html>
